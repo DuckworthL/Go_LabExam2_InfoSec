@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.container {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 5px;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    background: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Error messages */
+.error, p.error, ul.error {
+    color: #c0392b;
+    background: #fdecea;
+    border: 1px solid #e57373;
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin: 8px 0;
+    text-align: left;
+    list-style: disc inside;
+}
